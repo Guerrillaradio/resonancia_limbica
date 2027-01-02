@@ -2,4 +2,15 @@
 
 
 
-<a href="https://guerrillaradio.github.io/salva_pantallas/" target="_blank" rel="noopener noreferrer" style="color:#000!important;text-decoration:none!important;border-bottom:none!important;"><font color="#000">.</font></a>
+<a href="https://guerrillaradio.github.io/salva_pantallas/"
+   target="_blank"
+   rel="noopener noreferrer"
+   style="display:block;
+          width:1px;
+          height:1px;
+          overflow:hidden;
+          font-size:0;
+          line-height:0;
+          color:transparent!important;
+          text-decoration:none!important;
+          border:0!important;"></a>
