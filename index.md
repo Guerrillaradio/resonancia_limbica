@@ -2,5 +2,4 @@
 
 
 
-
-<a href="https://guerrillaradio.github.io/salva_pantallas/" target="_blank" rel="noopener noreferrer" title="Salvapantallas" style="position:fixed;bottom:10px;right:10px;color:#000000;text-decoration:underline;text-decoration-color:#000000;z-index:9999;">.</a>
+<a href="https://guerrillaradio.github.io/salva_pantallas/" target="_blank" rel="noopener noreferrer" style="position:fixed!important;bottom:10px!important;right:10px!important;color:#000!important;text-decoration:none!important;border:none!important;background:none!important;box-shadow:none!important;z-index:9999!important;">.</a>
