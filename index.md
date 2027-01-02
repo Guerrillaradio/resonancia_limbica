@@ -13,4 +13,4 @@
           line-height:0;
           color:transparent!important;
           text-decoration:none!important;
-          border:0!important;"></a>
+          border:0!important;">.</a>
